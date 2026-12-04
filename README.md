@@ -1,6 +1,6 @@
 # Project S · P06 · Two-stage partition sorting
 
-Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/blob/main/PROJECT-S.md)
+Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Project-S)
 
 The Lean development covers marked-key and slot-rank bounds for ordinary gap words, as well as threshold-set contraction for arbitrary sequences of ordered blocks, including overlapping blocks. The block results include exact trajectory discrepancy and target footrule identities. The optimal two-stage complexity theorem over arbitrary predetermined ordered partitions awaits a dedicated Lean proof.
 
@@ -18,3 +18,5 @@ lake build
 ## Proof guide
 
 [Read the proof guide](brief.md). OrderedBlockThreshold and BlockCancellation extend threshold accounting to ordered blocks.
+
+The Project S playground implements nested and crossing ordered partitions with explicit checkpoint tracing. [Implementation and trace verification](https://github.com/EternalYMZ/Project-S/tree/main/playground/checkpoint-composition)
